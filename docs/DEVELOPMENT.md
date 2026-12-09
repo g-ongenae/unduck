@@ -2,9 +2,9 @@
 
 Install dependencies with `pnpm install`, then start the development server with `pnpm dev`.
 
-- `pnpm lint` checks JavaScript and TypeScript with ESLint.
+- `pnpm lint` checks JavaScript and TypeScript with Oxlint.
 - `pnpm lint:fix` applies automatic lint fixes.
-- `pnpm format` formats the project with Prettier.
+- `pnpm format` formats the project with Oxfmt.
 - `pnpm format:check` checks formatting without changing files.
 - `pnpm test` runs the tests in `scripts/*.test.mjs`.
 - `pnpm build` checks TypeScript and builds the production app.
