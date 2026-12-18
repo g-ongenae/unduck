@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "suppressions": {
+    "scripts/kagi-bangs.mjs": {
+      "exports": {
+        "KAGI_BANGS_COMMIT": {}
+      }
+    },
+    "src/bang-store.ts": {
+      "exports": {
+        "DISABLED_BANGS_KEY": {},
+        "FALLBACK_BANG": {},
+        "USER_BANGS_KEY": {}
+      }
+    }
+  }
+}
